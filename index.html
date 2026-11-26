@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Salah Uddin | Civil Engineer, Project Management, Cybersecurity Enthusiast</title>
+<meta name="description" content="Portfolio of Salah Uddin: 10+ years in civil engineering and project management, now learning Linux, Python, networking and cybersecurity.">
+<meta property="og:title" content="Salah Uddin | Civil Engineer and Cybersecurity Enthusiast">
+<meta property="og:description" content="Building Infrastructure. Managing Projects. Securing the Digital Future.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0B1120">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230B1120'/%3E%3Cpath d='M6 22 16 8l10 14z' fill='none' stroke='%2306B6D4' stroke-width='2.5'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{navy:'#0B1120',panel:'#111827',blue:'#3B82F6',cyan:'#06B6D4',ink:'#F9FAFB',slate:'#94A3B8'},fontFamily:{sans:['Inter','system-ui','sans-serif']}}}}</script>
+<script src="https://unpkg.com/lucide@0.453.0/dist/umd/lucide.min.js" defer></script>
+<style>
+body{background:#0B1120;color:#F9FAFB;font-family:Inter,system-ui,sans-serif}
+.grid-bg{background-image:linear-gradient(rgba(148,163,184,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(148,163,184,.07) 1px,transparent 1px);background-size:44px 44px;-webkit-mask-image:radial-gradient(ellipse at 60% 40%,#000 30%,transparent 78%);mask-image:radial-gradient(ellipse at 60% 40%,#000 30%,transparent 78%)}
+.glass{background:rgba(17,24,39,.65);border:1px solid rgba(148,163,184,.16);backdrop-filter:blur(10px);border-radius:14px}
+.glass:hover{border-color:rgba(6,182,212,.45)}
+.grad{background:linear-gradient(90deg,#3B82F6,#06B6D4);-webkit-background-clip:text;background-clip:text;color:transparent}
+.btn{display:inline-flex;align-items:center;gap:.5rem;padding:.7rem 1.2rem;border-radius:10px;font-weight:600;font-size:.9rem;transition:.2s}
+.btn-p{background:linear-gradient(90deg,#3B82F6,#06B6D4);color:#0B1120}
+.btn-p:hover{filter:brightness(1.1)}
+.btn-s{border:1px solid rgba(148,163,184,.3)}
+.btn-s:hover{border-color:#06B6D4;color:#06B6D4}
+.badge{font-size:.75rem;padding:.2rem .6rem;border-radius:999px;background:rgba(59,130,246,.12);border:1px solid rgba(59,130,246,.3);color:#BFD7FF}
+.pulse{animation:pulse 2.4s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.35}}
+.draw{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 2.4s ease forwards .2s}
+@keyframes draw{to{stroke-dashoffset:0}}
+:focus-visible{outline:2px solid #06B6D4;outline-offset:3px;border-radius:6px}
+@media (prefers-reduced-motion:reduce){.pulse{animation:none}.draw{animation:none;stroke-dashoffset:0}html{scroll-behavior:auto}}
+section{scroll-margin-top:72px}
+</style>
+</head>
+<body>
+<a href="#main" class="sr-only focus:not-sr-only focus:fixed focus:top-2 focus:left-2 focus:z-50 focus:bg-cyan focus:text-navy focus:px-3 focus:py-2 rounded">Skip to content</a>
+
+<header class="fixed top-0 inset-x-0 z-40 bg-navy/80 backdrop-blur border-b border-white/5">
+ <nav class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between" aria-label="Main">
+  <a href="#home" class="font-bold tracking-tight">Salah <span class="grad">Uddin</span></a>
+  <ul id="navLinks" class="hidden md:flex gap-6 text-sm text-slate"></ul>
+  <button id="menuBtn" class="md:hidden p-2" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileNav"><i data-lucide="menu"></i></button>
+ </nav>
+ <ul id="mobileNav" class="hidden md:hidden px-5 pb-4 text-slate space-y-3 bg-navy"></ul>
+</header>
+
+<main id="main">
+<!-- HERO -->
+<section id="home" class="relative min-h-screen flex items-center overflow-hidden pt-16">
+ <div class="grid-bg absolute inset-0" aria-hidden="true"></div>
+ <div class="relative max-w-6xl mx-auto px-5 grid lg:grid-cols-2 gap-10 items-center w-full py-16">
+  <div>
+   <p class="text-cyan font-medium mb-4">Civil Engineer, Project Manager, Cybersecurity Learner</p>
+   <h1 class="text-5xl sm:text-7xl font-extrabold tracking-tight leading-none" id="heroName"></h1>
+   <p class="mt-5 text-lg text-slate" id="heroRoles"></p>
+   <p class="mt-6 text-xl font-medium max-w-md leading-snug" id="heroTag"></p>
+   <div class="mt-8 flex flex-wrap gap-3" id="heroBtns"></div>
+  </div>
+  <div class="glass p-4 sm:p-6" aria-hidden="true">
+   <svg viewBox="0 0 480 300" class="w-full h-auto" fill="none">
+    <g stroke="#94A3B8" stroke-opacity=".25"><path d="M0 250H480M0 200H480M0 150H480M0 100H480M0 50H480"/><path d="M80 0V300M160 0V300M240 0V300M320 0V300M400 0V300"/></g>
+    <path class="draw" d="M30 220H450M30 220 90 140 150 220 210 140 270 220 330 140 390 220 450 140M90 140H330M30 220 90 140M390 220 450 140" stroke="#3B82F6" stroke-width="2.5" stroke-linejoin="round"/>
+    <g fill="#0B1120" stroke="#06B6D4" stroke-width="2"><circle cx="90" cy="140" r="6"/><circle cx="210" cy="140" r="6"/><circle cx="330" cy="140" r="6"/><circle cx="150" cy="220" r="6"/><circle cx="270" cy="220" r="6"/><circle cx="390" cy="220" r="6"/></g>
+    <g transform="translate(200 40)"><path d="M40 0 80 14V46C80 68 62 82 40 90 18 82 0 68 0 46V14Z" fill="#06B6D4" fill-opacity=".1" stroke="#06B6D4" stroke-width="2.5"/><rect x="26" y="40" width="28" height="22" rx="3" stroke="#F9FAFB" stroke-width="2"/><path d="M31 40V33a9 9 0 0 1 18 0v7" stroke="#F9FAFB" stroke-width="2"/></g>
+    <g stroke="#06B6D4" stroke-dasharray="3 5" stroke-opacity=".7"><path d="M210 140V122M90 140 205 85M330 140 275 85"/></g>
+    <circle class="pulse" cx="240" cy="22" r="4" fill="#06B6D4"/>
+    <text x="30" y="270" fill="#94A3B8" font-size="12" font-family="monospace">$ whoami &gt; civil_engineer --learning=security</text>
+   </svg>
+  </div>
+ </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="py-24 bg-panel/50"><div class="max-w-6xl mx-auto px-5 grid lg:grid-cols-5 gap-10">
+ <div class="lg:col-span-2"><h2 class="text-3xl font-bold">About me</h2>
+  <dl class="mt-6 space-y-4 text-sm" id="facts"></dl></div>
+ <div class="lg:col-span-3 space-y-4 text-slate leading-relaxed max-w-prose" id="bio"></div>
+</div></section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="py-24"><div class="max-w-4xl mx-auto px-5">
+ <h2 class="text-3xl font-bold">Professional experience</h2>
+ <p class="text-slate mt-2">Placeholder entries. Replace them with your real roles in the CONFIG block of this file.</p>
+ <ol class="mt-10 border-l border-white/10 ml-3 space-y-8" id="timeline"></ol>
+</div></section>
+
+<!-- SKILLS -->
+<section id="skills" class="py-24 bg-panel/50"><div class="max-w-6xl mx-auto px-5">
+ <h2 class="text-3xl font-bold">Technical skills</h2>
+ <p class="text-slate mt-2 max-w-2xl">Civil engineering and project management are my professional strengths. The cybersecurity and IT cards show what I am learning, not professional experience.</p>
+ <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-5" id="skillGrid"></div>
+</div></section>
+
+<!-- PROJECTS -->
+<section id="projects" class="py-24"><div class="max-w-6xl mx-auto px-5">
+ <h2 class="text-3xl font-bold">Projects and portfolio</h2>
+ <p class="text-slate mt-2">Every card marked "Sample" is a placeholder until a real project is added.</p>
+ <div class="mt-6 flex flex-wrap gap-2" role="tablist" aria-label="Project categories" id="projTabs"></div>
+ <div class="mt-8 grid md:grid-cols-2 lg:grid-cols-3 gap-5" id="projGrid"></div>
+</div></section>
+
+<!-- JOURNEY -->
+<section id="journey" class="py-24 bg-panel/50"><div class="max-w-4xl mx-auto px-5">
+ <h2 class="text-3xl font-bold">Cybersecurity learning journey</h2>
+ <p class="text-slate mt-2">Learning activities only. No professional penetration-testing experience or certifications are claimed.</p>
+ <div class="mt-6 flex flex-wrap gap-4 text-sm text-slate" id="legend"></div>
+ <ol class="mt-8 space-y-4" id="roadmap"></ol>
+</div></section>
+
+<!-- EDUCATION -->
+<section id="education" class="py-24"><div class="max-w-6xl mx-auto px-5">
+ <h2 class="text-3xl font-bold">Education and certifications</h2>
+ <div class="mt-10 grid sm:grid-cols-2 gap-5" id="eduGrid"></div>
+</div></section>
+
+<!-- GITHUB -->
+<section id="github" class="py-24 bg-panel/50"><div class="max-w-6xl mx-auto px-5">
+ <h2 class="text-3xl font-bold">GitHub activity</h2>
+ <div class="mt-8 grid lg:grid-cols-3 gap-5">
+  <div class="glass p-6"><div class="flex items-center gap-3"><i data-lucide="github" class="text-cyan"></i><a id="ghUser" class="font-semibold hover:text-cyan" target="_blank" rel="noopener"></a></div>
+   <p class="text-slate text-sm mt-3">Languages I am practising</p><div class="flex flex-wrap gap-2 mt-2" id="langs"></div>
+   <a id="ghRepos" class="btn btn-s mt-6" target="_blank" rel="noopener"><i data-lucide="book-marked" class="w-4 h-4"></i>All repositories</a></div>
+  <div class="glass p-6 lg:col-span-2"><p class="font-semibold mb-4">Featured repositories</p><ul class="space-y-3" id="featured"></ul>
+   <p class="font-semibold mt-6 mb-3">Contribution activity</p>
+   <img id="ghChart" class="w-full rounded-lg bg-white/90 p-2" alt="GitHub contribution graph" loading="lazy" onerror="this.replaceWith(Object.assign(document.createElement('p'),{className:'text-slate text-sm',textContent:'Contribution graph appears once your GitHub username is set in CONFIG.'}))"></div>
+ </div>
+</div></section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-24"><div class="max-w-5xl mx-auto px-5 grid lg:grid-cols-2 gap-10">
+ <div><h2 class="text-3xl font-bold">Contact</h2><p class="text-slate mt-3 max-w-sm">Open to conversations about project management, infrastructure, and technology roles.</p>
+  <ul class="mt-8 space-y-4" id="contactList"></ul></div>
+ <form id="form" class="glass p-6 space-y-4" novalidate>
+  <div><label for="fName" class="text-sm text-slate">Your name</label><input id="fName" required class="mt-1 w-full bg-navy border border-white/15 rounded-lg px-3 py-2.5" autocomplete="name"></div>
+  <div><label for="fEmail" class="text-sm text-slate">Your email</label><input id="fEmail" type="email" required class="mt-1 w-full bg-navy border border-white/15 rounded-lg px-3 py-2.5" autocomplete="email"></div>
+  <div><label for="fMsg" class="text-sm text-slate">Message</label><textarea id="fMsg" rows="4" required class="mt-1 w-full bg-navy border border-white/15 rounded-lg px-3 py-2.5"></textarea></div>
+  <button class="btn btn-p" type="submit"><i data-lucide="send" class="w-4 h-4"></i>Send message</button>
+  <p id="formMsg" class="text-sm" role="status"></p>
+ </form>
+</div></section>
+</main>
+
+<footer class="border-t border-white/10 py-8 text-center text-sm text-slate">
+ <p>From building physical infrastructure to exploring digital security.</p>
+ <p class="mt-1">&copy; <span id="yr"></span> Salah Uddin</p>
+</footer>
+
+<script>
+/* ============ CONFIG: edit everything about the site here ============ */
+const CONFIG = {
+  name: "Salah Uddin",
+  roles: "Civil Engineer | Project Management | Cybersecurity Enthusiast",
+  tagline: "Building Infrastructure. Managing Projects. Securing the Digital Future.",
+  //location: "Bangladesh",
+  email: "infoshadowlab@gmail.com",             // TODO
+  github: "NoBodyCanHide",              // TODO
+  linkedin: "https://www.linkedin.com/in/your-profile", // TODO
+  cv: "assets/documents/Salah-Uddin-CV.pdf",
+  bio: [
+    "I am a civil engineer with over 10 years of experience in construction, infrastructure development, procurement and project management. My work covers planning and scheduling, cost estimation, contract management and site coordination.",
+    "I am also interested in bringing technology into engineering workflows, which leads me to learning Linux, Python, networking and cybersecurity, with a strong interest in digital security and automation.",
+    "Engineering taught me to manage risk and build things that last. I bring that mindset to security, and I learn by doing practical labs and small projects."
+  ],
+  facts: [["Experience","10+ years in Civil Engineering"],["Education","Bachelor's Degree in Civil Engineering"],/*["Location","Bangladesh"],*/["Learning now","Cybersecurity, Linux, Python, Networking, Automation"]],
+  experience: [ // placeholders: replace with real history
+    {title:"Job Position", org:"Organization Name", period:"Start year - End year", duties:["Responsibility one (edit me)","Responsibility two (edit me)"], wins:["Major achievement (edit me)"]},
+    {title:"Job Position", org:"Organization Name", period:"Start year - End year", duties:["Responsibility one (edit me)"], wins:["Major achievement (edit me)"]}
+  ],
+  skills: [
+    {icon:"hard-hat", title:"Civil engineering", tag:"Professional", items:["AutoCAD","ETABS","Structural Analysis","Engineering Documentation","Infrastructure Development","Construction Supervision"]},
+    {icon:"kanban", title:"Project management", tag:"Professional", items:["Microsoft Project","Planning & Scheduling","Construction Management","BOQ & Cost Estimation","Procurement & Contracts","Coordination","Progress Monitoring"]},
+    {icon:"file-spreadsheet", title:"Microsoft Office", tag:"Professional", items:["Excel","Word","PowerPoint","Office Suite"]},
+    {icon:"shield-check", title:"Cybersecurity", tag:"Learning", items:["CIA Triad","Threat, Vulnerability & Risk","Security Fundamentals","Ethical Hacking Basics","Security Awareness","TryHackMe labs"]},
+    {icon:"terminal", title:"Linux and networking", tag:"Learning", items:["Linux Command Line","Bash & Zsh","Permissions & Ownership","Users & Groups","TCP/IP","Ports & Protocols","Network Troubleshooting"]},
+    {icon:"code-2", title:"Python and automation", tag:"Learning", items:["Python","Bash Scripting","Basic Automation","Git & GitHub","HTML & CSS"]}
+  ],
+  projectCategories: ["Engineering","Cybersecurity & IT","Personal Technology"],
+  projects: [ // cat = index in projectCategories. Set sample:false when real.
+    {cat:0,name:"Infrastructure Development",desc:"Describe a real infrastructure project: scope, your role and outcome.",tools:["AutoCAD","MS Project"],status:"Sample",repo:"",link:"",sample:true},
+    {cat:0,name:"Structural Engineering",desc:"Describe a structural analysis or design project you delivered.",tools:["ETABS","AutoCAD"],status:"Sample",repo:"",link:"",sample:true},
+    {cat:0,name:"Construction Management",desc:"Describe a project you managed on site, including procurement and monitoring.",tools:["BOQ","Excel"],status:"Sample",repo:"",link:"",sample:true},
+    {cat:0,name:"Planning & Scheduling",desc:"Describe a schedule or cost plan you built and how it was tracked.",tools:["MS Project","Excel"],status:"Sample",repo:"",link:"",sample:true},
+    {cat:1,name:"Linux Administration Labs",desc:"Practice labs on users, groups, permissions and services.",tools:["Linux","Bash"],status:"Sample",repo:"",link:"",sample:true},
+    {cat:1,name:"Networking Practice",desc:"Notes and exercises on TCP/IP, ports and troubleshooting.",tools:["TCP/IP","Wireshark"],status:"Sample",repo:"",link:"",sample:true},
+    {cat:1,name:"Cybersecurity Fundamentals Labs",desc:"Write-ups of TryHackMe and hands-on security fundamentals labs.",tools:["TryHackMe"],status:"Sample",repo:"",link:"",sample:true},
+    {cat:1,name:"Bash Automation",desc:"Small shell scripts that automate repetitive tasks.",tools:["Bash","Zsh"],status:"Sample",repo:"",link:"",sample:true},
+    {cat:1,name:"Python Security Scripts",desc:"Beginner scripts for safe, authorised learning exercises.",tools:["Python"],status:"Sample",repo:"",link:"",sample:true},
+    {cat:2,name:"Python Applications",desc:"Describe a Python app you built and what it solves.",tools:["Python"],status:"Sample",repo:"",link:"",sample:true},
+    {cat:2,name:"GitHub Projects",desc:"A repository that shows your coding practice.",tools:["Git","GitHub"],status:"Sample",repo:"",link:"",sample:true},
+    {cat:2,name:"Productivity Automation",desc:"A script or workflow that saves time in daily work.",tools:["Python","Excel"],status:"Sample",repo:"",link:"",sample:true}
+  ],
+  /* status: "done" | "current" | "upcoming" */
+  roadmap: [
+    {name:"Cybersecurity Fundamentals", status:"current", note:"Add notes, e.g. CIA triad and risk basics covered."},
+    {name:"Linux & Bash", status:"current", note:"Add notes, e.g. permissions and users labs."},
+    {name:"Computer Networking", status:"upcoming", note:""},
+    {name:"Python Programming", status:"upcoming", note:""},
+    {name:"Security Tools & Practical Labs", status:"upcoming", note:""},
+    {name:"Ethical Hacking Fundamentals", status:"upcoming", note:""},
+    {name:"Security Automation", status:"upcoming", note:""}
+  ],
+  education: [ // placeholders: do not add anything you have not earned
+    {icon:"graduation-cap", type:"Degree", name:"Bachelor's Degree in Civil Engineering", org:"Institution name", date:"Completion year"},
+    {icon:"briefcase", type:"Professional training", name:"Training name", org:"Provider", date:"Completion date"},
+    {icon:"award", type:"Technical certification", name:"Certificate name", org:"Issuer", date:"Completion date"},
+    {icon:"shield", type:"Cybersecurity learning certificate", name:"Certificate name", org:"Platform", date:"Completion date"}
+  ],
+  featuredRepos: [{name:"repository-name", desc:"Short description of the repository."},{name:"another-repository", desc:"Short description of the repository."}],
+  languages: ["Python","Bash","HTML","CSS"]
+};
+/* ====================================================================== */
+
+const $=s=>document.querySelector(s), ico=n=>`<i data-lucide="${n}" class="w-5 h-5"></i>`;
+const gh=`https://github.com/${CONFIG.github}`;
+const NAV=[["about","About"],["experience","Experience"],["skills","Skills"],["projects","Projects"],["journey","Learning"],["education","Education"],["github","GitHub"],["contact","Contact"]];
+
+$("#navLinks").innerHTML=NAV.map(([id,t])=>`<li><a class="hover:text-cyan transition" href="#${id}">${t}</a></li>`).join("");
+$("#mobileNav").innerHTML=NAV.map(([id,t])=>`<li><a class="block" href="#${id}">${t}</a></li>`).join("");
+$("#menuBtn").onclick=e=>{const m=$("#mobileNav");m.classList.toggle("hidden");e.currentTarget.setAttribute("aria-expanded",!m.classList.contains("hidden"))};
+$("#mobileNav").onclick=e=>{if(e.target.tagName==="A")$("#mobileNav").classList.add("hidden")};
+
+$("#heroName").textContent=CONFIG.name; $("#heroRoles").textContent=CONFIG.roles; $("#heroTag").textContent=CONFIG.tagline;
+$("#heroBtns").innerHTML=`<a class="btn btn-p" href="#projects">Explore my work</a>
+<a class="btn btn-s" href="${CONFIG.cv}" download>${ico("download").replace("w-5 h-5","w-4 h-4")}Download CV</a>
+<a class="btn btn-s" href="${gh}" target="_blank" rel="noopener" aria-label="GitHub profile">${ico("github").replace("w-5 h-5","w-4 h-4")}GitHub</a>
+<a class="btn btn-s" href="${CONFIG.linkedin}" target="_blank" rel="noopener" aria-label="LinkedIn profile">${ico("linkedin").replace("w-5 h-5","w-4 h-4")}LinkedIn</a>`;
+
+$("#bio").innerHTML=CONFIG.bio.map(p=>`<p>${p}</p>`).join("");
+$("#facts").innerHTML=CONFIG.facts.map(([k,v])=>`<div class="glass px-4 py-3"><dt class="text-slate">${k}</dt><dd class="font-medium mt-0.5">${v}</dd></div>`).join("");
+
+$("#timeline").innerHTML=CONFIG.experience.map(j=>`<li class="pl-6 relative"><span class="absolute -left-[7px] top-2 w-3 h-3 rounded-full bg-cyan"></span>
+<div class="glass p-5"><div class="flex flex-wrap justify-between gap-2"><h3 class="font-semibold text-lg">${j.title}</h3><span class="text-sm text-slate">${j.period}</span></div>
+<p class="text-cyan text-sm">${j.org}</p>
+<p class="mt-3 text-sm font-medium">Responsibilities</p><ul class="list-disc ml-5 text-slate text-sm mt-1 space-y-1">${j.duties.map(d=>`<li>${d}</li>`).join("")}</ul>
+<p class="mt-3 text-sm font-medium">Major achievements</p><ul class="list-disc ml-5 text-slate text-sm mt-1 space-y-1">${j.wins.map(d=>`<li>${d}</li>`).join("")}</ul></div></li>`).join("");
+
+$("#skillGrid").innerHTML=CONFIG.skills.map(s=>`<article class="glass p-6 transition"><div class="flex items-center justify-between"><span class="text-cyan">${ico(s.icon)}</span><span class="text-xs ${s.tag==="Learning"?"text-cyan":"text-slate"}">${s.tag}</span></div>
+<h3 class="font-semibold mt-3">${s.title}</h3><div class="flex flex-wrap gap-2 mt-4">${s.items.map(i=>`<span class="badge">${i}</span>`).join("")}</div></article>`).join("");
+
+let tab=0;
+function renderProjects(){
+ $("#projTabs").innerHTML=CONFIG.projectCategories.map((c,i)=>`<button role="tab" aria-selected="${i===tab}" data-i="${i}" class="btn ${i===tab?"btn-p":"btn-s"}">${c}</button>`).join("");
+ $("#projGrid").innerHTML=CONFIG.projects.filter(p=>p.cat===tab).map(p=>{
+  const repo=p.repo?`<a class="btn btn-s !py-2" href="${p.repo}" target="_blank" rel="noopener">${ico("github").replace("w-5 h-5","w-4 h-4")}Repository</a>`:`<span class="text-xs text-slate">Repository link pending</span>`;
+  const view=p.link?`<a class="btn btn-p !py-2" href="${p.link}" target="_blank" rel="noopener">View project</a>`:`<button class="btn btn-s !py-2 opacity-50 cursor-not-allowed" disabled>View project</button>`;
+  return `<article class="glass p-6 flex flex-col"><div class="flex justify-between items-start gap-2"><h3 class="font-semibold">${p.name}</h3><span class="badge shrink-0">${p.sample?"Sample":p.status}</span></div>
+  <p class="text-slate text-sm mt-3 flex-1">${p.desc}</p><div class="flex flex-wrap gap-2 mt-4">${p.tools.map(t=>`<span class="badge">${t}</span>`).join("")}</div>
+  <p class="text-xs text-slate mt-4">Status: ${p.status}</p><div class="flex flex-wrap items-center gap-3 mt-3">${view}${repo}</div></article>`}).join("");
+ lucide.createIcons();
+}
+$("#projTabs").onclick=e=>{const b=e.target.closest("button");if(b){tab=+b.dataset.i;renderProjects()}};
+
+const ST={done:["Completed","check-circle-2","text-emerald-400"],current:["Currently learning","loader","text-cyan"],upcoming:["Upcoming","circle-dashed","text-slate"]};
+$("#legend").innerHTML=Object.values(ST).map(([t,i,c])=>`<span class="flex items-center gap-2 ${c}">${ico(i)}${t}</span>`).join("");
+$("#roadmap").innerHTML=CONFIG.roadmap.map(r=>{const [t,i,c]=ST[r.status];return `<li class="glass p-5 flex gap-4 ${r.status==="current"?"border-cyan/50":""}"><span class="${c} mt-0.5">${ico(i)}</span>
+<div><h3 class="font-semibold">${r.name}</h3><p class="text-xs ${c}">${t}</p>${r.note?`<p class="text-sm text-slate mt-2">${r.note}</p>`:""}</div></li>`}).join("");
+
+$("#eduGrid").innerHTML=CONFIG.education.map(e=>`<article class="glass p-6 flex gap-4"><span class="text-cyan">${ico(e.icon)}</span><div><p class="text-xs text-slate">${e.type}</p><h3 class="font-semibold">${e.name}</h3><p class="text-sm text-slate mt-1">${e.org}</p><p class="text-sm text-slate">${e.date}</p></div></article>`).join("");
+
+$("#ghUser").textContent="@"+CONFIG.github; $("#ghUser").href=gh; $("#ghRepos").href=gh+"?tab=repositories";
+$("#langs").innerHTML=CONFIG.languages.map(l=>`<span class="badge">${l}</span>`).join("");
+$("#featured").innerHTML=CONFIG.featuredRepos.map(r=>`<li><a class="glass block p-4 hover:text-cyan" href="${gh}/${r.name}" target="_blank" rel="noopener"><span class="font-medium">${r.name}</span><span class="block text-sm text-slate mt-1">${r.desc}</span></a></li>`).join("");
+$("#ghChart").src=`https://ghchart.rshah.org/3B82F6/${CONFIG.github}`;
+
+$("#contactList").innerHTML=[["mail","Email",CONFIG.email,"mailto:"+CONFIG.email],["linkedin","LinkedIn","Connect on LinkedIn",CONFIG.linkedin],["github","GitHub","@"+CONFIG.github,gh],["map-pin","Location",CONFIG.location,""]]
+ .map(([i,l,v,h])=>`<li class="flex items-center gap-4"><span class="glass p-3 text-cyan">${ico(i)}</span><div><p class="text-xs text-slate">${l}</p>${h?`<a class="hover:text-cyan" href="${h}" ${h.startsWith("http")?'target="_blank" rel="noopener"':""}>${v}</a>`:`<p>${v}</p>`}</div></li>`).join("");
+
+/* Contact form: opens the visitor's email app. See README to switch to Formspree. */
+$("#form").onsubmit=e=>{e.preventDefault();const n=$("#fName").value.trim(),m=$("#fEmail").value.trim(),b=$("#fMsg").value.trim(),o=$("#formMsg");
+ if(!n||!/^\S+@\S+\.\S+$/.test(m)||!b){o.textContent="Enter your name, a valid email and a message.";o.className="text-sm text-amber-400";return}
+ location.href=`mailto:${CONFIG.email}?subject=${encodeURIComponent("Portfolio message from "+n)}&body=${encodeURIComponent(b+"\n\nReply to: "+m)}`;
+ o.textContent="Opening your email app to send the message.";o.className="text-sm text-emerald-400"};
+
+$("#yr").textContent=new Date().getFullYear();
+document.addEventListener("DOMContentLoaded",()=>{});
+renderProjects(); window.addEventListener("load",()=>lucide.createIcons());
+</script>
+</body>
+</html>
